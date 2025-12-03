@@ -1,0 +1,273 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* IMPORT GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* LOGIN PAGE */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    padding: 1rem;
+}
+
+.login-form {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 2.5rem;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+    width: 100%;
+    max-width: 380px;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.login-form h2 {
+    text-align: center;
+    margin-bottom: 1.8rem;
+    font-weight: 600;
+    color: #222;
+}
+
+.form-group {
+    margin-bottom: 1.3rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #555;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.85rem;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #6a11cb;
+    box-shadow: 0 0 0 3px rgba(106, 17, 203, 0.15);
+    outline: none;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 0.85rem;
+    background: #6a11cb;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.25s;
+}
+
+.btn-login:hover {
+    background: #5a0fb1;
+    transform: translateY(-2px);
+}
+
+.message {
+    margin-top: 1rem;
+    padding: 0.85rem;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.message.success {
+    background: #e7f9ed;
+    color: #2e7d32;
+}
+
+.message.error {
+    background: #fdecea;
+    color: #c62828;
+}
+
+/* DASHBOARD */
+.dashboard-container {
+    min-height: 100vh;
+}
+
+.header {
+    background: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-weight: 500;
+}
+
+.btn-logout {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-logout:hover {
+    background: #e04444;
+    transform: translateY(-2px);
+}
+
+.main-content {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* FORM CARD */
+.book-form-section {
+    background: white;
+    padding: 2rem;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    margin-bottom: 2rem;
+}
+
+.book-form-section h2 {
+    margin-bottom: 1.3rem;
+    font-weight: 600;
+    color: #222;
+}
+
+.btn-submit {
+    background: #00c853;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.2s;
+}
+
+.btn-submit:hover {
+    background: #00a844;
+    transform: translateY(-2px);
+}
+
+/* LIST SECTION */
+.books-list-section h2 {
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.books-list {
+    display: grid;
+    gap: 1rem;
+}
+
+/* BOOK ITEM CARD */
+.book-item {
+    background: white;
+    padding: 1.3rem 1.6rem;
+    border-radius: 15px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.book-info h3 {
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+}
+
+.book-info p {
+    color: #777;
+    margin-bottom: 0.2rem;
+}
+
+.book-actions {
+    display: flex;
+    gap: 0.6rem;
+}
+
+.btn-edit, .btn-delete {
+    padding: 0.55rem 1.1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: 0.2s;
+}
+
+.btn-edit {
+    background: #ffca28;
+    color: #212529;
+}
+
+.btn-edit:hover {
+    background: #f4b400;
+}
+
+.btn-delete {
+    background: #ff4d4d;
+    color: white;
+}
+
+.btn-delete:hover {
+    background: #e04444;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* MODAL */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 18px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    animation: fadeIn 0.3s ease;
+}
+

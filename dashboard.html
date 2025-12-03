@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Aplikasi Perpustakaan</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="header">
+            <h1>Aplikasi Perpustakaan</h1>
+            <div class="user-info">
+                <span id="usernameDisplay">User</span>
+                <button id="logoutBtn" class="btn-logout" onclick="handleLogout()">Logout</button>
+            </div>
+        </header>
+        
+        <main class="main-content">
+            <div class="book-form-section">
+                <!-- di dalam book-form-section -->
+<h2 id="formTitle">Tambah Buku Baru</h2>
+<form id="bookForm">
+    <input type="hidden" id="book_id" name="book_id" value="">
+    <div class="form-group">
+        <label for="judul_buku">Judul Buku:</label>
+        <input type="text" id="judul_buku" name="judul_buku" required>
+    </div>
+    <div class="form-group">
+        <label for="penerbit">Penerbit:</label>
+        <input type="text" id="penerbit" name="penerbit" required>
+    </div>
+    <div class="form-group">
+        <label for="tahun_terbit">Tahun Terbit:</label>
+        <input type="number" id="tahun_terbit" name="tahun_terbit" min="1900" max="2030" required>
+    </div>
+    <button type="submit" id="btnSubmit" class="btn-submit">Tambah Buku</button>
+    <button type="button" id="btnCancelEdit" class="btn-submit" style="display:none; margin-left:8px; background:#e0e0e0; color:#222;">Batal</button>
+</form>
+
+            
+            <div class="books-list-section">
+                <h2>Daftar Buku</h2>
+                <div id="booksList" class="books-list">
+                    <!-- Data buku akan dimuat di sini -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- EDIT MODAL -->
+<div id="editModal" class="modal">
+    <div class="modal-content">
+        <h3>Edit Buku</h3>
+
+        <form id="editBookForm">
+            <input type="hidden" id="edit_id">
+
+            <div class="form-group">
+                <label>Judul Buku:</label>
+                <input type="text" id="edit_judul" required>
+            </div>
+
+            <div class="form-group">
+                <label>Penerbit:</label>
+                <input type="text" id="edit_penerbit" required>
+            </div>
+
+            <div class="form-group">
+                <label>Tahun Terbit:</label>
+                <input type="number" id="edit_tahun" min="1900" max="2030" required>
+            </div>
+
+            <button type="submit" class="btn-submit">Simpan</button>
+
+            <button type="button" class="btn-logout" id="closeModal">
+                Batal
+            </button>
+        </form>
+    </div>
+</div>
+
+    
+    <script src="js/auth.js"></script>
+    <script src="js/books.js"></script>
+
+</body>
+</html>
